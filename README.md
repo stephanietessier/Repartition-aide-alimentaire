@@ -1,4 +1,4 @@
-# Répartition intelligente de l'aide alimentaire — AI for Good
+# Répartition intelligente de l'aide alimentaire - AI for Good
 
 Projet éducatif de machine learning avec **données imaginées** pour aider une organisation humanitaire à mieux répartir l'aide alimentaire entre plusieurs quartiers.
 
